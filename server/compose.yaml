@@ -1,12 +1,12 @@
 services:
   monoapp:
-    image: taras0mazepa/monoapp:0.0.24
+    image: taras0mazepa/monoapp:0.0.25
     restart: unless-stopped
     ports:
       - "8080:8080"
     environment:
-      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
-      GH_TOKEN: ${GH_TOKEN:-}
+      MONOAPP_OPENROUTER_API_KEY: ${MONOAPP_OPENROUTER_API_KEY:-}
+      MONOAPP_GITHUB_TOKEN: ${MONOAPP_GITHUB_TOKEN:-}
     volumes:
       - monoapp-data:/data
 

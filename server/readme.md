@@ -8,7 +8,7 @@ Single-node hosting for the monoapp server, using the prebuilt
 Before the first run, put the OpenRouter key into `.env` next to `compose.yaml`:
 
 ```sh
-echo "OPENROUTER_API_KEY=..." > .env
+echo "MONOAPP_OPENROUTER_API_KEY=..." > .env
 ```
 
 ## Run
